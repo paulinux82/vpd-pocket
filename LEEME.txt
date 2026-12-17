@@ -1,0 +1,5 @@
+VPD Pocket v2 — tema oscuro/claro
+
+Abrí index.html para probar la calculadora localmente. El botón ☀/☾ cambia el tema y recuerda la elección.
+
+Para instalar como PWA en Android, publicá toda esta carpeta en un servidor HTTPS (por ejemplo GitHub Pages), abrí la dirección en Chrome y elegí Instalar aplicación / Agregar a pantalla principal. Tras abrirla online una vez, probá en modo avión.
